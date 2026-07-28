@@ -81,7 +81,7 @@ dengan faktor kedua: OTP (login) atau nomor tiket (cek status guest).
 
 ```
 Input NIK → lookup pemohon → kirim OTP 6 digit ke WA terdaftar (tampil ter-mask)
-→ input OTP (exp 5 menit, maks 5 percobaan) → login (remember ~30 hari)
+→ input OTP (exp 5 menit, maks 5 percobaan) → login (remember ~1 hari)
 ```
 
 - Tidak ada password untuk warga (`users.password` nullable). Tidak ada flow
